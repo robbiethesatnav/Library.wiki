@@ -41,7 +41,7 @@ Here follows the list of the top ten female tennis players:
 9. kvitova
 10. kerber
 
-Here follows a list of attributes of male players that can be recalled by replacing player with a desired player's surname:
+Here follows a list of attributes of male players that can be recalled by replacing *player* with a desired player's surname:
 
 - player.name
 - player.rank
