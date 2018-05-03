@@ -2,7 +2,7 @@
 
 ## Male Players
 
-For reference, here follows the list of notation for the top ten male tennis players:
+For reference, here follows the notation for the top ten male tennis players:
 1. nadal
 2. federer
 3. cilic
@@ -28,7 +28,7 @@ The function that generates the outcome of the match between two male players is
 
 ## Female Players
 
-Here follows the list of notation for the top ten female tennis players:
+Here follows the notation for the top ten female tennis players:
 
 1. halep
 2. wozniacki
