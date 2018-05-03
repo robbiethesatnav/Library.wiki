@@ -1,5 +1,10 @@
 # Background
 
+## Theory
+
+The library works by creating a parameter for each player as function  of their statistics.  The library then models the tennis match between two players by using this parameter and an element of randomness.  The modelled match is then played out, and the winner is outputted.  The time the match lasts is dependent on the total number of points scaled by the normal distribution.
+
+## Background Reading
 Here follows some background reading:
 
 - The Rating of Chessplayers, Past and Present, *Apred E. Elo, 1978*
